@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valsartan &mdash; N M Mohai Minul</title>
+<meta name="description" content="A six-stage linear synthesis from L-valine, designed so that genotoxic and nitrosamine impurities are controlled by the route itself rather than removed afterwa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">N M Mohai Minul</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#expertise">Expertise</a></li>
+      <li><a href="index.html#programs">Programs</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<header class="ph">
+  <div class="wrap">
+    <div class="ph-text">
+      <a class="back" href="index.html#programs"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>All programs</a>
+      <div class="cls">Cardiovascular · Angiotensin II receptor blocker</div>
+      <h1>Valsartan</h1>
+      <p class="sub">A six-stage linear synthesis from L-valine, designed so that genotoxic and nitrosamine impurities are controlled by the route itself rather than removed afterwards.</p>
+      <p class="iupac">(S)-3-Methyl-2-(N-{[2'-(2H-tetrazol-5-yl)biphenyl-4-yl]methyl}pentanamido)butanoic acid</p>
+      <div class="meta"><span>6 stages</span><span>Starting material: L-valine</span><span>ICH M7 impurity control</span></div>
+    </div>
+    <figure class="mol3d" data-mol="valsartan"><canvas role="img" aria-label="3D ball-and-stick model of Valsartan"></canvas><figcaption><b>Valsartan</b> &middot; C<sub>24</sub>H<sub>29</sub>N<sub>5</sub>O<sub>3</sub> &middot; hover to rotate</figcaption></figure>
+  </div>
+</header>
+<main class="proj">
+<section>
+  <div class="wrap">
+    <h2>Background</h2>
+    <p class="lede">Valsartan belongs to the biphenyltetrazole &ldquo;sartan&rdquo; class of angiotensin II receptor blockers used in hypertension and heart failure. The tetrazole-forming step common to this class proceeds through nitrile and azide intermediates, which gives sartan APIs a well-documented regulatory risk of genotoxic impurities (GTIs) and, at later stages, N-nitrosamine impurities. The objective was therefore not only to build the molecule, but to build it inside a process that holds these impurities below ICH M7-aligned limits.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Synthetic route</h2>
+    <p class="lede">The route starts directly from L-valine so that the amino-acid stereocentre is carried through the synthesis rather than installed later. This gave tighter control over stereochemical and related impurities than a convergent late-stage coupling would have allowed.</p>
+    <ol class="route"><li><b>Esterification of the amino acid</b><span>Fischer esterification of L-valine to its methyl ester hydrochloride.</span></li><li><b>N-Alkylation (substituted amine formation)</b><span>Catalytic N-alkylation of the valine methyl ester with 4'-(bromomethyl)biphenyl-2-carbonitrile to install the biphenylnitrile arm.</span></li><li><b>Schotten&ndash;Baumann acylation</b><span>N-acylation of the resulting secondary amine with valeryl (pentanoyl) chloride under biphasic conditions to build the pentanamide side chain.</span></li><li><b>[3+2] catalytic cycloaddition</b><span>Cycloaddition of the aryl nitrile with an azide source to construct the tetrazole ring. This is the step of greatest impurity risk in the route.</span></li><li class="purify"><b>Purification by salting and desalting</b><span>Isolation of the tetrazole as a defined salt to reject regioisomeric and metal-catalyst-derived impurities.</span></li><li class="purify"><b>Isolation by recrystallization</b><span>Final recrystallization to afford valsartan free acid.</span></li></ol>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Process development</h2>
+    <p class="lede">What went wrong first, and how the process was changed to fix it.</p>
+    <div class="chal"><div class="card"><h3>Genotoxic impurity at ester hydrolysis</h3><p>The original process used base-catalysed hydrolysis of the valsartan methyl ester to the valsartan salt. Under the initial base conditions, a GTI formed above the acceptable limit.</p><span class="fix"><b>Resolution &mdash;</b> Optimising the base catalyst brought the impurity back within the target specification.</span></div><div class="card"><h3>Nitrosamine risk at the cycloaddition</h3><p>The [3+2] cycloaddition in Stage 4 introduces a potential nitrosating pathway, so the control strategy could not rely on purification alone.</p><span class="fix"><b>Resolution &mdash;</b> A two-pronged strategy: vulnerable secondary-amine-bearing intermediates were eliminated to prevent the formation of volatile mutagens such as NDMA, and the crystallization kinetics in Stage 6 were tuned as an engineered purge point that partitions trace genotoxic species into the mother liquor.</span></div></div>
+  </div>
+</section>
+</main>
+<div class="wrap"><div class="pager"><a href="losartan.html"><div class="label">Next</div><div class="val">Losartan Potassium</div></a><a href="index.html#programs"><div class="label">Back to</div><div class="val">All programs</div></a></div></div>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 N M Mohai Minul</span>
+    <span>Bangladesh</span>
+  </div>
+</footer>
+<script src="mols.js"></script>
+<script src="mol3d.js"></script>
+</body>
+</html>
