@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N. M. Mohai Minul (Abir) — Process &amp; Synthetic Chemist</title>
+<meta name="description" content="Senior R&amp;D Officer at Incepta Pharmaceuticals. API synthesis, process development and scale-up, ICH M7 impurity control, polymorph control. Prospective PhD applicant, Fall 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1b2d; --ink-2:#1c2b42; --paper:#f7f7f4; --card:#ffffff;
+    --text:#1f2733; --muted:#5a6473; --line:#e3e4df;
+    --accent:#0f766e; --accent-soft:#e3f1ef; --on-ink:#e8edf3; --on-ink-muted:#a9b4c3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--accent)} a:hover{color:#0b5a54}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(15,27,45,.96);backdrop-filter:blur(6px)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+  .brand{font-family:"Space Grotesk";font-weight:700;color:#fff;text-decoration:none;letter-spacing:.02em}
+  .brand:hover{color:#fff}
+  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+  nav ul a{color:var(--on-ink-muted);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;display:inline-block}
+  nav ul a:hover{color:#fff;background:var(--ink-2)}
+  /* hero */
+  header.hero{background:var(--ink);color:var(--on-ink);padding:88px 0 96px;position:relative;overflow:hidden}
+  .hero .wrap{display:flex;gap:56px;align-items:center;flex-wrap:wrap}
+  .hero-text{flex:1 1 520px;min-width:0}
+  .eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#7fd1c7;font-weight:600}
+  .hero h1{font-size:clamp(38px,6vw,64px);color:#fff;margin:14px 0 6px}
+  .hero .aka{color:var(--on-ink-muted);font-size:18px;margin:0 0 22px}
+  .hero p.lead{font-size:20px;color:var(--on-ink);max-width:640px;margin:0 0 32px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px}
+  .btn-primary{background:#14b8a6;color:#062a26} .btn-primary:hover{background:#2dd4bf;color:#062a26}
+  .btn-ghost{border:1px solid #3a4a63;color:#fff} .btn-ghost:hover{background:var(--ink-2);color:#fff}
+  .portrait{flex:0 0 260px;width:260px;height:260px;border-radius:50%;background:var(--ink-2);border:2px solid #2c3d57;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .portrait img{width:100%;height:100%;object-fit:cover}
+  .portrait span{font-family:"Space Grotesk";font-size:84px;font-weight:700;color:#7fd1c7}
+  .hex-bg{position:absolute;right:-60px;bottom:-80px;width:420px;opacity:.07;pointer-events:none}
+  /* stats */
+  .stats{margin-top:-44px;position:relative;z-index:2}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+  .stat b{display:block;font-family:"Space Grotesk";font-size:36px;color:var(--ink);line-height:1.1}
+  .stat span{color:var(--muted);font-size:15px}
+  /* sections */
+  section{padding:88px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:32px;flex-wrap:wrap}
+  .sec-head .num{font-family:"Space Grotesk";color:var(--accent);font-weight:600}
+  .sec-head h2{font-size:clamp(28px,3.4vw,38px);color:var(--ink)}
+  .about-grid{display:grid;grid-template-columns:3fr 2fr;gap:48px}
+  .about-grid p{margin:0 0 18px}
+  .facts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;align-self:start}
+  .facts dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px}
+  .facts dt{color:var(--muted)} .facts dd{margin:0;font-weight:500}
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+  .card h3{font-size:21px;color:var(--ink);margin-bottom:10px;display:flex;gap:12px;align-items:center}
+  .card p{margin:0;color:var(--muted);font-size:16px}
+  .icon{width:40px;height:40px;flex:0 0 40px;border-radius:10px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;color:var(--accent)}
+  .mols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .mol{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;position:relative}
+  .mol .cls{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .mol h3{font-size:22px;color:var(--ink);margin:8px 0 10px}
+  .mol p{margin:0;color:var(--muted);font-size:15.5px}
+  .mol.feature{background:var(--ink);border-color:var(--ink)}
+  .mol.feature h3{color:#fff} .mol.feature p{color:var(--on-ink-muted)} .mol.feature .cls{color:#7fd1c7}
+  .tag{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;background:#14b8a6;color:#062a26}
+  .timeline{border-left:2px solid var(--line);margin-left:8px;padding-left:32px;display:flex;flex-direction:column;gap:36px}
+  .tl{position:relative}
+  .tl::before{content:"";position:absolute;left:-41px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .tl .when{font-size:14px;color:var(--muted);font-weight:500}
+  .tl h3{font-size:22px;color:var(--ink);margin:4px 0 2px}
+  .tl .org{font-weight:600;color:var(--accent);margin-bottom:12px}
+  .tl ul{margin:0;padding-left:20px;color:var(--text)} .tl li{margin-bottom:6px}
+  .edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .edu .card .grade{margin-top:14px;font-family:"Space Grotesk";font-weight:600;color:var(--ink)}
+  .seeking{background:var(--accent-soft);border:1px solid #c7e3df;border-radius:18px;padding:40px 44px;display:flex;gap:40px;flex-wrap:wrap;align-items:center}
+  .seeking > div{flex:1 1 420px;min-width:0}
+  .seeking h2{font-size:30px;color:var(--ink);margin-bottom:12px}
+  .seeking p{margin:0}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:#fff;border:1px solid #c7e3df;color:var(--ink);font-weight:500;padding:8px 14px;border-radius:999px;font-size:15px}
+  .contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .contact a.card{text-decoration:none;color:inherit;display:block}
+  .contact a.card:hover{border-color:var(--accent)}
+  .contact .label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .contact .val{font-family:"Space Grotesk";font-size:19px;color:var(--ink);margin-top:6px;word-break:break-word}
+  footer{margin-top:96px;background:var(--ink);color:var(--on-ink-muted);padding:28px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media (max-width:860px){
+    .stats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .about-grid,.cards,.edu,.contact{grid-template-columns:1fr}
+    .mols{grid-template-columns:1fr}
+    .portrait{width:180px;height:180px;flex-basis:180px} .portrait span{font-size:60px}
+    .seeking{padding:28px 24px}
+    header.hero{padding:56px 0 84px}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Abir · Chemist</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="hex-bg" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="4">
+    <polygon points="100,10 178,55 178,145 100,190 22,145 22,55"/>
+    <polygon points="100,40 152,70 152,130 100,160 48,130 48,70"/>
+  </svg>
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="eyebrow">Process Chemistry · API Synthesis · Scale-up</div>
+      <h1>N. M. Mohai Minul</h1>
+      <p class="aka">Abir · Senior R&amp;D Officer, Incepta Pharmaceuticals Ltd., Bangladesh</p>
+      <p class="lead">I take generic drug substances from the bench to the plant: designing synthetic routes, scaling them up, and keeping genotoxic and nitrosamine impurities under control.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="cv.pdf">Download CV</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <!-- To use your photo: save it as photo.jpg next to this file, then replace the <span> below with  <img src="photo.jpg" alt="Portrait of N. M. Mohai Minul"> -->
+    <div class="portrait"><span aria-hidden="true">NM</span></div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="stat"><b>4.5+</b><span>years in industrial API R&amp;D</span></div>
+      <div class="stat"><b>6</b><span>generic drug substances synthesized</span></div>
+      <div class="stat"><b>5</b><span>chemists on the team I lead</span></div>
+      <div class="stat"><b>1st</b><span>large-scale Ibrutinib synthesis in Bangladesh</span></div>
+    </div>
+  </div>
+</div>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2>About</h2></div>
+    <div class="about-grid">
+      <div>
+        <p>I'm a synthetic chemist at Incepta Pharmaceuticals, one of Bangladesh's largest drug manufacturers. Since 2022 I have worked across the full life of an active pharmaceutical ingredient: route selection, process development, scale-up, impurity profiling and solid-form control.</p>
+        <p>I trained in inorganic chemistry at Shahjalal University of Science and Technology and planned to work on transition-metal chemistry. When COVID hit, I moved toward medicinal and process chemistry, and I haven't looked back.</p>
+        <p>Today I lead a team of five chemists. I'm now looking to deepen that industrial experience through a PhD in synthetic organic, process or medicinal chemistry.</p>
+      </div>
+      <div class="facts">
+        <dl>
+          <dt>Role</dt><dd>Senior R&amp;D Officer</dd>
+          <dt>Company</dt><dd>Incepta Pharmaceuticals Ltd.</dd>
+          <dt>Based in</dt><dd>Bangladesh</dd>
+          <dt>Team</dt><dd>5 chemists</dd>
+          <dt>Degrees</dt><dd>BSc &amp; MSc Chemistry, SUST</dd>
+          <dt>English</dt><dd>IELTS 6.5</dd>
+          <dt>Next step</dt><dd>PhD, Fall 2027</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2>Expertise</h2></div>
+    <div class="cards">
+      <div class="card">
+        <h3><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg></span>API synthesis</h3>
+        <p>Multi-step synthesis of generic drug substances, from route scouting and reagent selection to a reproducible lab process.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l5 3V10l5 3V6l4 2v13"/></svg></span>Process development &amp; scale-up</h3>
+        <p>Taking processes from grams to plant batches: optimizing yield, safety and cost, and troubleshooting at each scale.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>Genotoxic &amp; nitrosamine impurities</h3>
+        <p>Impurity profiling and control strategies for mutagenic and nitrosamine impurities under ICH M7, including sartan-class APIs.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg></span>Polymorph &amp; crystallization control</h3>
+        <p>Designing crystallizations that deliver the right solid form, consistently, batch after batch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">03</span><h2>Drug substance programs</h2></div>
+    <div class="mols">
+      <div class="mol feature">
+        <div class="cls">Oncology · BTK inhibitor</div>
+        <h3>Ibrutinib</h3>
+        <p>Synthesis and scale-up of a complex targeted cancer therapy.</p>
+        <span class="tag">First large-scale synthesis in Bangladesh</span>
+      </div>
+      <div class="mol">
+        <div class="cls">Cardiovascular · ARB</div>
+        <h3>Valsartan</h3>
+        <p>Process work with nitrosamine impurity control under ICH M7.</p>
+      </div>
+      <div class="mol">
+        <div class="cls">Cardiovascular · ARB</div>
+        <h3>Losartan Potassium</h3>
+        <p>Synthesis, process development and impurity profiling.</p>
+      </div>
+      <div class="mol">
+        <div class="cls">Anti-infective</div>
+        <h3>Atovaquone</h3>
+        <p>Synthesis and process development.</p>
+      </div>
+      <div class="mol">
+        <div class="cls">Hormonal · Progestin</div>
+        <h3>Medroxyprogesterone Acetate</h3>
+        <p>Steroid API process development.</p>
+      </div>
+      <div class="mol">
+        <div class="cls">Respiratory · LTRA</div>
+        <h3>Montelukast Sodium</h3>
+        <p>Designed the end-to-end process flow for the API.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="tl">
+        <div class="when">2026 – present</div>
+        <h3>Senior Research &amp; Development Officer</h3>
+        <div class="org">Incepta Pharmaceuticals Ltd., Bangladesh</div>
+        <ul>
+          <li>Lead a team of five chemists on API synthesis and process development.</li>
+          <li>Own impurity strategy (ICH M7, nitrosamines) and solid-form control for active programs.</li>
+          <li>Plan and troubleshoot lab-to-plant scale-up.</li>
+        </ul>
+      </div>
+      <div class="tl">
+        <div class="when">Sep 2022 – Dec 2025</div>
+        <h3>Research &amp; Development Officer</h3>
+        <div class="org">Incepta Pharmaceuticals Ltd., Bangladesh</div>
+        <ul>
+          <li>Synthesized six generic drug substances, including Valsartan, Losartan Potassium, Ibrutinib, Atovaquone and Medroxyprogesterone Acetate.</li>
+          <li>Carried out the first large-scale synthesis of Ibrutinib in Bangladesh.</li>
+          <li>Developed crystallization processes for polymorph control.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">05</span><h2>Education</h2></div>
+    <div class="edu">
+      <div class="card">
+        <h3>MSc in Chemistry</h3>
+        <p>Shahjalal University of Science and Technology (SUST), Sylhet · Major: Inorganic Chemistry</p>
+        <div class="grade">CGPA 3.73 / 4.00</div>
+      </div>
+      <div class="card">
+        <h3>BSc in Chemistry</h3>
+        <p>Shahjalal University of Science and Technology (SUST), Sylhet</p>
+        <div class="grade">CGPA 3.20 / 4.00</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="seeking">
+      <div>
+        <h2>Looking for a PhD position — Fall 2027</h2>
+        <p>I'd like to bring industrial process experience into academic research. If your group works in these areas, I'd be glad to talk.</p>
+      </div>
+      <div class="chips">
+        <span class="chip">Synthetic organic chemistry</span>
+        <span class="chip">Process chemistry</span>
+        <span class="chip">Medicinal chemistry</span>
+        <span class="chip">Catalysis</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">06</span><h2>Contact</h2></div>
+    <div class="contact">
+      <a class="card" href="mailto:YOUR_EMAIL@example.com">
+        <div class="label">Email</div>
+        <div class="val">[YOUR EMAIL]</div>
+      </a>
+      <a class="card" href="https://www.linkedin.com/in/YOUR-PROFILE">
+        <div class="label">LinkedIn</div>
+        <div class="val">[YOUR LINKEDIN]</div>
+      </a>
+      <a class="card" href="cv.pdf">
+        <div class="label">CV</div>
+        <div class="val">Download PDF</div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 N. M. Mohai Minul (Abir)</span>
+    <span>Bangladesh</span>
+  </div>
+</footer>
+
+</body>
+</html>
