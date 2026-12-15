@@ -1,6 +1,6 @@
-# Abir — portfolio site
+# N M Mohai Minul — portfolio site
 
-Personal portfolio of N. M. Mohai Minul (Abir), process & synthetic chemist.
+Personal portfolio of N M Mohai Minul, process & synthetic chemist.
 
 ## Files
 - `index.html` — the whole site (no build step)
