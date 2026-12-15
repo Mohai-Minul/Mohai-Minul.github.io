@@ -43,7 +43,6 @@
   .portrait{flex:0 0 260px;width:260px;height:260px;border-radius:50%;background:var(--ink-2);border:2px solid #2c3d57;display:flex;align-items:center;justify-content:center;overflow:hidden}
   .portrait img{width:100%;height:100%;object-fit:cover}
   .portrait span{font-family:"Space Grotesk";font-size:84px;font-weight:700;color:#7fd1c7}
-  .hex-bg{position:absolute;right:-60px;bottom:-80px;width:420px;opacity:.07;pointer-events:none}
   /* stats */
   .stats{margin-top:-44px;position:relative;z-index:2}
   .stats .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
@@ -93,7 +92,7 @@
   .contact a.card:hover{border-color:var(--accent)}
   .contact .label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
   .contact .val{font-family:"Space Grotesk";font-size:19px;color:var(--ink);margin-top:6px;word-break:break-word}
-  footer{margin-top:96px;background:var(--ink);color:var(--on-ink-muted);padding:28px 0;font-size:14px}
+  footer{margin-top:0;background:var(--ink);color:var(--on-ink-muted);padding:28px 0;font-size:14px}
   footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   @media (max-width:860px){
     .stats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -105,18 +104,39 @@
   }
 
 
-  /* chemistry background motifs (very faint) */
-  header.hero{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.05' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100'/%3E%3C/g%3E%3C/svg%3E")}
-  main section{padding:88px 0;}
-  #about{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='260' viewBox='0 0 340 260'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpolygon points='106.0,105.0 80.0,120.0 54.0,105.0 54.0,75.0 80.0,60.0 106.0,75.0'/%3E%3Ccircle cx='80' cy='90' r='17'/%3E%3Cpath d='M106 75L132 90L158 75L184 90'/%3E%3Cpath d='M158 75L158 45M164 75L164 45'/%3E%3Ctext x='152' y='40' stroke='none' fill='%230f766e' fill-opacity='0.13'%3EO%3C/text%3E%3Cpath d='M184 90L210 75'/%3E%3Ctext x='212' y='80' stroke='none' fill='%230f766e' fill-opacity='0.13'%3EOH%3C/text%3E%3Cpath d='M80 120L80 148'/%3E%3Ctext x='74' y='163' stroke='none' fill='%230f766e' fill-opacity='0.13'%3EN%3C/text%3E%3Cpath d='M88 158L110 172M72 158L50 172'/%3E%3Cpolygon points='284.0,200.0 272.0,220.8 248.0,220.8 236.0,200.0 248.0,179.2 272.0,179.2'/%3E%3Cpath d='M236 200L210 214'/%3E%3Ctext x='194' y='220' stroke='none' fill='%230f766e' fill-opacity='0.13'%3ECl%3C/text%3E%3C/g%3E%3C/svg%3E");}
-  #expertise{background-color:#f2f4f1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpath d='M50 40h20M54 40v40L28 140h64L66 80V40'/%3E%3Cpath d='M36 118h48'/%3E%3Cpath d='M150 30h18M152 30v56'/%3E%3Cpath d='M166 30v56'/%3E%3Ccircle cx='159' cy='112' r='30'/%3E%3Cpath d='M132 118h54'/%3E%3Cpath d='M240 30v100a12 12 0 0 0 24 0V30'/%3E%3Cpath d='M236 30h32M240 90h24'/%3E%3Cpath d='M90 180v60h70v-60M86 180h78M90 210h70'/%3E%3Ccircle cx='250' cy='200' r='4'/%3E%3Ccircle cx='262' cy='188' r='3'/%3E%3Ccircle cx='244' cy='184' r='2.5'/%3E%3C/g%3E%3C/svg%3E");}
-  #programs{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='230' viewBox='0 0 300 230'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpolygon points='82.5,73.0 60.0,86.0 37.5,73.0 37.5,47.0 60.0,34.0 82.5,47.0'/%3E%3Ccircle cx='60' cy='60' r='14'/%3E%3Cpolygon points='222.0,50.0 211.0,69.1 189.0,69.1 178.0,50.0 189.0,30.9 211.0,30.9'/%3E%3Ctext x='194' y='75' stroke='none' fill='%230f766e' fill-opacity='0.13'%3E%3C/text%3E%3Cpolygon points='162.5,163.0 140.0,176.0 117.5,163.0 117.5,137.0 140.0,124.0 162.5,137.0'/%3E%3Ctext x='134' y='184' stroke='none' fill='%230f766e' fill-opacity='0.13'%3EN%3C/text%3E%3Cpolygon points='250,140 272,156 264,182 236,182 228,156'/%3E%3Ctext x='244' y='200' stroke='none' fill='%230f766e' fill-opacity='0.13'%3ES%3C/text%3E%3Cpolygon points='58.0,190.0 49.0,205.6 31.0,205.6 22.0,190.0 31.0,174.4 49.0,174.4'/%3E%3Cpath d='M58 190h30'/%3E%3C/g%3E%3C/svg%3E");}
-  #experience{background-color:#f2f4f1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='190' viewBox='0 0 380 190'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpolygon points='82.5,93.0 60.0,106.0 37.5,93.0 37.5,67.0 60.0,54.0 82.5,67.0'/%3E%3Ccircle cx='60' cy='80' r='14'/%3E%3Cpath d='M120 80h120M228 72l12 8-12 8'/%3E%3Ctext x='160' y='68' stroke='none' fill='%230f766e' fill-opacity='0.13'%3EPd/C, H2%3C/text%3E%3Ctext x='168' y='104' stroke='none' fill='%230f766e' fill-opacity='0.13'%3Ereflux%3C/text%3E%3Cpolygon points='322.5,93.0 300.0,106.0 277.5,93.0 277.5,67.0 300.0,54.0 322.5,67.0'/%3E%3Cpath d='M326 65l20-12'/%3E%3Ctext x='348' y='55' stroke='none' fill='%230f766e' fill-opacity='0.13'%3ENH2%3C/text%3E%3Cpath d='M40 160h40M60 140v40'/%3E%3Ctext x='100' y='165' stroke='none' fill='%230f766e' fill-opacity='0.13'%3Escale-up%3C/text%3E%3C/g%3E%3C/svg%3E");}
-  #education{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='140' viewBox='0 0 300 140'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.06' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Crect x='10' y='10' width='52' height='52' rx='4'/%3E%3Ctext x='16' y='26' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E6%3C/text%3E%3Ctext x='36' y='50' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3EC%3C/text%3E%3Crect x='70' y='10' width='52' height='52' rx='4'/%3E%3Ctext x='76' y='26' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E7%3C/text%3E%3Ctext x='96' y='50' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3EN%3C/text%3E%3Crect x='130' y='10' width='52' height='52' rx='4'/%3E%3Ctext x='136' y='26' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E8%3C/text%3E%3Ctext x='156' y='50' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3EO%3C/text%3E%3Crect x='190' y='10' width='52' height='52' rx='4'/%3E%3Ctext x='196' y='26' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E27%3C/text%3E%3Ctext x='216' y='50' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3ECo%3C/text%3E%3Crect x='250' y='10' width='52' height='52' rx='4'/%3E%3Ctext x='256' y='26' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E1%3C/text%3E%3Ctext x='276' y='50' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3EH%3C/text%3E%3Crect x='40' y='76' width='52' height='52' rx='4'/%3E%3Ctext x='46' y='92' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E9%3C/text%3E%3Ctext x='66' y='116' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3EF%3C/text%3E%3Crect x='100' y='76' width='52' height='52' rx='4'/%3E%3Ctext x='106' y='92' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E16%3C/text%3E%3Ctext x='126' y='116' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3ES%3C/text%3E%3Crect x='160' y='76' width='52' height='52' rx='4'/%3E%3Ctext x='166' y='92' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E17%3C/text%3E%3Ctext x='186' y='116' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3ECl%3C/text%3E%3Crect x='220' y='76' width='52' height='52' rx='4'/%3E%3Ctext x='226' y='92' stroke='none' fill='%230f766e' fill-opacity='0.07'%3E46%3C/text%3E%3Ctext x='246' y='116' text-anchor='middle' font-size='20' stroke='none' fill='%230f766e' fill-opacity='.07'%3EPd%3C/text%3E%3C/g%3E%3C/svg%3E");}
-  #seeking{background-color:#f2f4f1;}
-  .seeking{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='230' height='230' viewBox='0 0 230 230'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.13' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Ccircle cx='115' cy='115' r='6'/%3E%3Cellipse cx='115' cy='115' rx='70' ry='24'/%3E%3Cellipse cx='115' cy='115' rx='70' ry='24' transform='rotate(60 115 115)'/%3E%3Cellipse cx='115' cy='115' rx='70' ry='24' transform='rotate(120 115 115)'/%3E%3C/g%3E%3C/svg%3E");}
-  #contact{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%230f766e' stroke-opacity='0.11' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpath d='M20 60L80 30L140 60L80 90Z'/%3E%3Cpath d='M20 60v60l60 30 60-30V60M80 90v60'/%3E%3Ccircle cx='20' cy='60' r='4'/%3E%3Ccircle cx='80' cy='30' r='4'/%3E%3Ccircle cx='140' cy='60' r='4'/%3E%3Ccircle cx='80' cy='90' r='4'/%3E%3Ccircle cx='20' cy='120' r='4'/%3E%3Ccircle cx='80' cy='150' r='4'/%3E%3Ccircle cx='140' cy='120' r='4'/%3E%3C/g%3E%3C/svg%3E");}
-  footer{margin-top:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.05' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round' font-family='Arial,sans-serif' font-size='13'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100'/%3E%3C/g%3E%3C/svg%3E")}
+
+  /* 3D molecules */
+  main section{padding:88px 0}
+  #expertise,#experience,#seeking{background-color:#f2f4f1}
+  .sec-head{align-items:flex-end}
+  .sec-head h2{margin-right:auto}
+  figure.mol3d{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+  figure.mol3d canvas{width:320px;height:200px;display:block;cursor:grab;touch-action:pan-y}
+  figure.mol3d figcaption{font-size:13px;color:var(--muted);text-align:center}
+  figure.mol3d figcaption b{color:var(--ink);font-weight:600}
+  @media (max-width:860px){figure.mol3d{width:100%}figure.mol3d canvas{width:100%;max-width:340px}}
+
+  /* 3D molecules */
+  main section{padding:88px 0}
+  #expertise,#experience,#seeking{background-color:#f2f4f1}
+  .sec-head{align-items:flex-end}
+  .sec-head h2{margin-right:auto}
+  figure.mol3d{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+  figure.mol3d canvas{width:360px;height:220px;display:block;cursor:grab;touch-action:pan-y}
+  figure.mol3d figcaption{font-size:13px;color:var(--muted);text-align:center}
+  figure.mol3d figcaption b{color:var(--ink);font-weight:600}
+  @media (max-width:860px){figure.mol3d{width:100%}figure.mol3d canvas{width:100%;max-width:340px}}
+
+  /* 3D molecules */
+  main section{padding:88px 0}
+  #expertise,#experience,#seeking{background-color:#f2f4f1}
+  .sec-head{align-items:flex-end}
+  .sec-head h2{margin-right:auto}
+  figure.mol3d{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+  figure.mol3d canvas{width:360px;height:220px;display:block;cursor:grab;touch-action:pan-y}
+  figure.mol3d figcaption{font-size:13px;color:var(--muted);text-align:center}
+  figure.mol3d figcaption b{color:var(--ink);font-weight:600}
+  @media (max-width:860px){nav{position:static}figure.mol3d{width:100%}figure.mol3d canvas{width:100%;max-width:340px}}
 </style>
 </head>
 <body>
@@ -136,10 +156,6 @@
 </nav>
 
 <header class="hero" id="top">
-  <svg class="hex-bg" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="4">
-    <polygon points="100,10 178,55 178,145 100,190 22,145 22,55"/>
-    <polygon points="100,40 152,70 152,130 100,160 48,130 48,70"/>
-  </svg>
   <div class="wrap">
     <div class="hero-text">
       <div class="eyebrow">Process Chemistry · API Synthesis · Scale-up</div>
@@ -170,7 +186,7 @@
 <main>
 <section id="about">
   <div class="wrap">
-    <div class="sec-head"><span class="num">01</span><h2>About</h2></div>
+    <div class="sec-head"><span class="num">01</span><h2>About</h2><figure class="mol3d" data-mol="ticagrelor"><canvas role="img" aria-label="3D ball-and-stick model of Ticagrelor"></canvas><figcaption><b>Ticagrelor</b> · C<sub>23</sub>H<sub>28</sub>F<sub>2</sub>N<sub>6</sub>O<sub>4</sub>S · hover to rotate</figcaption></figure></div>
     <div class="about-grid">
       <div>
         <p>I'm a synthetic chemist at Incepta Pharmaceuticals, one of Bangladesh's largest drug manufacturers. Since 2022 I have worked across the full life of an active pharmaceutical ingredient: route selection, process development, scale-up, impurity profiling and solid-form control.</p>
@@ -194,7 +210,7 @@
 
 <section id="expertise">
   <div class="wrap">
-    <div class="sec-head"><span class="num">02</span><h2>Expertise</h2></div>
+    <div class="sec-head"><span class="num">02</span><h2>Expertise</h2><figure class="mol3d" data-mol="imatinib"><canvas role="img" aria-label="3D ball-and-stick model of Imatinib Mesilate"></canvas><figcaption><b>Imatinib Mesilate</b> · C<sub>30</sub>H<sub>35</sub>N<sub>7</sub>O<sub>4</sub>S · hover to rotate</figcaption></figure></div>
     <div class="cards">
       <div class="card">
         <h3><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg></span>API synthesis</h3>
@@ -218,7 +234,7 @@
 
 <section id="programs">
   <div class="wrap">
-    <div class="sec-head"><span class="num">03</span><h2>Drug substance programs</h2></div>
+    <div class="sec-head"><span class="num">03</span><h2>Drug substance programs</h2><figure class="mol3d" data-mol="ibrutinib"><canvas role="img" aria-label="3D ball-and-stick model of Ibrutinib"></canvas><figcaption><b>Ibrutinib</b> · C<sub>25</sub>H<sub>24</sub>N<sub>6</sub>O<sub>2</sub> · hover to rotate</figcaption></figure></div>
     <div class="mols">
       <div class="mol feature">
         <div class="cls">Oncology · BTK inhibitor</div>
@@ -257,7 +273,7 @@
 
 <section id="experience">
   <div class="wrap">
-    <div class="sec-head"><span class="num">04</span><h2>Experience</h2></div>
+    <div class="sec-head"><span class="num">04</span><h2>Experience</h2><figure class="mol3d" data-mol="valsartan"><canvas role="img" aria-label="3D ball-and-stick model of Valsartan"></canvas><figcaption><b>Valsartan</b> · C<sub>24</sub>H<sub>29</sub>N<sub>5</sub>O<sub>3</sub> · hover to rotate</figcaption></figure></div>
     <div class="timeline">
       <div class="tl">
         <div class="when">2026 – present</div>
@@ -285,7 +301,7 @@
 
 <section id="education">
   <div class="wrap">
-    <div class="sec-head"><span class="num">05</span><h2>Education</h2></div>
+    <div class="sec-head"><span class="num">05</span><h2>Education</h2><figure class="mol3d" data-mol="losartan"><canvas role="img" aria-label="3D ball-and-stick model of Losartan Potassium"></canvas><figcaption><b>Losartan Potassium</b> · C<sub>22</sub>H<sub>22</sub>ClKN<sub>6</sub>O · hover to rotate</figcaption></figure></div>
     <div class="edu">
       <div class="card">
         <h3>MSc in Chemistry</h3>
@@ -320,7 +336,7 @@
 
 <section id="contact">
   <div class="wrap">
-    <div class="sec-head"><span class="num">06</span><h2>Contact</h2></div>
+    <div class="sec-head"><span class="num">06</span><h2>Contact</h2><figure class="mol3d" data-mol="atovaquone"><canvas role="img" aria-label="3D ball-and-stick model of Atovaquone"></canvas><figcaption><b>Atovaquone</b> · C<sub>22</sub>H<sub>19</sub>ClO<sub>3</sub> · hover to rotate</figcaption></figure></div>
     <div class="contact">
       <a class="card" href="mailto:YOUR_EMAIL@example.com">
         <div class="label">Email</div>
@@ -346,5 +362,57 @@
   </div>
 </footer>
 
+<script>
+var MOLS={"ticagrelor":{"name":"Ticagrelor","formula":"C23H28F2N6O4S","atoms":[["C",-3.45,5.75,-0.19],["C",-3.68,4.58,-1.13],["C",-2.96,3.3,-0.7],["S",-1.15,3.45,-0.88],["C",-0.63,1.85,-0.3],["N",-1.58,0.95,0.03],["C",-1.23,-0.29,0.48],["N",-2.22,-1.23,0.85],["C",-3.59,-1.05,0.39],["C",-4.54,-0.14,1.11],["C",-4.74,-1.64,1.17],["C",-5.91,-2.28,0.45],["C",-5.71,-3.35,-0.45],["C",-6.78,-3.95,-1.12],["C",-8.07,-3.5,-0.89],["F",-9.09,-4.07,-1.53],["C",-8.29,-2.45,0.0],["F",-9.53,-2.01,0.23],["C",-7.23,-1.85,0.66],["C",0.13,-0.57,0.57],["N",0.84,-1.68,0.96],["N",2.14,-1.4,0.84],["N",2.24,-0.14,0.36],["C",3.53,0.47,0.13],["C",4.31,-0.21,-1.0],["C",5.73,-0.43,-0.46],["O",6.27,-1.6,-1.07],["C",7.55,-1.42,-1.67],["C",8.69,-1.64,-0.69],["O",8.85,-0.53,0.18],["C",5.5,-0.64,1.03],["O",6.69,-0.4,1.78],["C",4.43,0.41,1.38],["O",5.1,1.67,1.58],["C",1.01,0.42,0.19],["N",0.7,1.65,-0.25],["H",-3.72,5.5,0.83],["H",-2.4,6.08,-0.21],["H",-4.06,6.61,-0.5],["H",-3.41,4.86,-2.16],["H",-4.76,4.37,-1.14],["H",-3.21,3.05,0.33],["H",-3.31,2.48,-1.34],["H",-1.83,-2.17,0.93],["H",-3.66,-1.07,-0.7],["H",-4.18,0.35,2.0],["H",-5.2,0.46,0.49],["H",-4.48,-2.11,2.12],["H",-4.7,-3.71,-0.65],["H",-6.61,-4.77,-1.81],["H",-7.43,-1.05,1.36],["H",3.35,1.52,-0.14],["H",3.85,-1.16,-1.31],["H",4.34,0.42,-1.9],["H",6.35,0.45,-0.65],["H",7.62,-0.45,-2.17],["H",7.62,-2.19,-2.45],["H",9.63,-1.76,-1.23],["H",8.53,-2.54,-0.07],["H",8.15,-0.62,0.87],["H",5.16,-1.65,1.25],["H",6.69,0.57,1.97],["H",3.92,0.17,2.31],["H",4.43,2.31,1.93]],"bonds":[[0,1,1],[1,2,1],[2,3,1],[3,4,1],[4,5,1.5],[5,6,1.5],[6,7,1],[7,8,1],[8,9,1],[9,10,1],[10,11,1],[11,12,1.5],[12,13,1.5],[13,14,1.5],[14,15,1],[14,16,1.5],[16,17,1],[16,18,1.5],[6,19,1.5],[19,20,1.5],[20,21,1.5],[21,22,1.5],[22,23,1],[23,24,1],[24,25,1],[25,26,1],[26,27,1],[27,28,1],[28,29,1],[25,30,1],[30,31,1],[30,32,1],[32,33,1],[22,34,1.5],[34,35,1.5],[35,4,1.5],[10,8,1],[18,11,1.5],[34,19,1.5],[32,23,1],[0,36,1],[0,37,1],[0,38,1],[1,39,1],[1,40,1],[2,41,1],[2,42,1],[7,43,1],[8,44,1],[9,45,1],[9,46,1],[10,47,1],[12,48,1],[13,49,1],[18,50,1],[23,51,1],[24,52,1],[24,53,1],[25,54,1],[27,55,1],[27,56,1],[28,57,1],[28,58,1],[29,59,1],[30,60,1],[31,61,1],[32,62,1],[33,63,1]]},"imatinib":{"name":"Imatinib Mesilate","formula":"C30H35N7O4S","atoms":[["C",-3.93,3.85,0.24],["C",-2.49,3.41,0.1],["C",-1.5,4.41,0.1],["C",-0.15,4.07,-0.01],["C",0.23,2.74,-0.14],["N",1.56,2.31,-0.27],["C",2.71,3.08,-0.23],["O",2.78,4.28,0.01],["C",3.98,2.34,-0.46],["C",4.06,1.28,-1.37],["C",5.27,0.61,-1.56],["C",6.41,0.98,-0.84],["C",7.73,0.24,-1.05],["N",7.62,-1.21,-0.82],["C",7.4,-1.53,0.6],["C",8.64,-1.33,1.52],["N",9.83,-2.04,1.02],["C",11.0,-1.77,1.85],["C",10.09,-1.69,-0.38],["C",8.84,-1.9,-1.28],["C",6.34,2.06,0.06],["C",5.13,2.74,0.24],["C",-0.76,1.75,-0.14],["C",-2.13,2.06,-0.01],["N",-3.12,1.06,-0.02],["C",-3.13,-0.32,-0.19],["N",-2.02,-1.02,-0.43],["C",-2.14,-2.35,-0.57],["C",-3.33,-3.01,-0.48],["C",-4.44,-2.24,-0.22],["C",-5.8,-2.79,-0.09],["C",-6.76,-2.18,0.74],["C",-8.05,-2.72,0.87],["C",-8.35,-3.86,0.14],["N",-7.46,-4.48,-0.67],["C",-6.23,-3.92,-0.77],["N",-4.34,-0.89,-0.07],["H",-4.02,4.93,0.3],["H",-4.5,3.53,-0.64],["H",-4.37,3.43,1.15],["H",-1.77,5.45,0.2],["H",0.58,4.88,-0.02],["H",1.7,1.31,-0.36],["H",3.2,0.98,-1.97],["H",5.32,-0.22,-2.27],["H",8.01,0.43,-2.1],["H",8.52,0.71,-0.44],["H",7.12,-2.6,0.66],["H",6.56,-0.98,1.02],["H",8.84,-0.26,1.63],["H",8.39,-1.71,2.52],["H",11.26,-0.71,1.85],["H",10.81,-2.07,2.89],["H",11.87,-2.34,1.51],["H",10.43,-0.66,-0.47],["H",10.89,-2.33,-0.78],["H",8.62,-2.97,-1.33],["H",9.08,-1.61,-2.31],["H",7.21,2.37,0.61],["H",5.07,3.57,0.93],["H",-0.45,0.72,-0.24],["H",-4.08,1.36,0.14],["H",-1.21,-2.88,-0.76],["H",-3.38,-4.09,-0.58],["H",-6.51,-1.28,1.3],["H",-8.79,-2.26,1.5],["H",-9.32,-4.32,0.21],["H",-5.58,-4.45,-1.46],["C",-12.6,0.06,0.56],["S",-14.17,-0.0,-0.28],["O",-14.13,0.85,-1.43],["O",-14.64,-1.37,-0.33],["O",-15.05,0.79,0.83],["H",-12.32,1.1,0.72],["H",-11.86,-0.43,-0.07],["H",-12.69,-0.47,1.51],["H",-15.49,1.53,0.38]],"bonds":[[0,1,1],[1,2,1.5],[2,3,1.5],[3,4,1.5],[4,5,1],[5,6,1],[6,7,2],[6,8,1],[8,9,1.5],[9,10,1.5],[10,11,1.5],[11,12,1],[12,13,1],[13,14,1],[14,15,1],[15,16,1],[16,17,1],[16,18,1],[18,19,1],[11,20,1.5],[20,21,1.5],[4,22,1.5],[22,23,1.5],[23,24,1],[24,25,1],[25,26,1.5],[26,27,1.5],[27,28,1.5],[28,29,1.5],[29,30,1],[30,31,1.5],[31,32,1.5],[32,33,1.5],[33,34,1.5],[34,35,1.5],[29,36,1.5],[23,1,1.5],[36,25,1.5],[21,8,1.5],[35,30,1.5],[19,13,1],[0,37,1],[0,38,1],[0,39,1],[2,40,1],[3,41,1],[5,42,1],[9,43,1],[10,44,1],[12,45,1],[12,46,1],[14,47,1],[14,48,1],[15,49,1],[15,50,1],[17,51,1],[17,52,1],[17,53,1],[18,54,1],[18,55,1],[19,56,1],[19,57,1],[20,58,1],[21,59,1],[22,60,1],[24,61,1],[27,62,1],[28,63,1],[31,64,1],[32,65,1],[33,66,1],[35,67,1],[68,69,1],[69,70,2],[69,71,2],[69,72,1],[68,73,1],[68,74,1],[68,75,1],[72,76,1]]},"ibrutinib":{"name":"Ibrutinib","formula":"C25H24N6O2","atoms":[["C",-5.0,-3.22,-1.94],["C",-5.1,-1.88,-1.88],["C",-5.63,-1.22,-0.65],["O",-6.41,-1.82,0.08],["N",-5.23,0.09,-0.4],["C",-5.88,0.75,0.72],["C",-5.44,2.2,0.89],["C",-3.93,2.29,0.98],["C",-3.25,1.67,-0.26],["C",-4.18,0.82,-1.13],["N",-2.01,0.96,0.07],["N",-0.84,1.43,-0.43],["C",0.07,0.57,0.05],["C",1.49,0.78,-0.24],["C",1.91,1.08,-1.55],["C",3.25,1.28,-1.83],["C",4.21,1.18,-0.83],["O",5.52,1.43,-1.17],["C",6.47,0.6,-0.65],["C",6.39,-0.79,-0.76],["C",7.41,-1.6,-0.24],["C",8.51,-1.0,0.36],["C",8.61,0.39,0.44],["C",7.6,1.19,-0.07],["C",3.81,0.93,0.49],["C",2.46,0.73,0.77],["C",-0.52,-0.48,0.8],["C",-0.15,-1.65,1.48],["N",1.14,-2.15,1.55],["N",-1.11,-2.38,2.1],["C",-2.39,-1.95,2.03],["N",-2.86,-0.87,1.41],["C",-1.88,-0.17,0.81],["H",-5.29,-3.83,-1.1],["H",-4.65,-3.71,-2.84],["H",-4.84,-1.27,-2.73],["H",-5.64,0.19,1.62],["H",-6.96,0.71,0.58],["H",-5.89,2.63,1.8],["H",-5.8,2.81,0.05],["H",-3.62,3.34,1.07],["H",-3.59,1.8,1.9],["H",-2.93,2.51,-0.91],["H",-3.59,0.14,-1.77],["H",-4.73,1.48,-1.83],["H",1.17,1.16,-2.35],["H",3.57,1.52,-2.86],["H",5.53,-1.26,-1.24],["H",7.35,-2.68,-0.31],["H",9.32,-1.62,0.76],["H",9.48,0.84,0.9],["H",7.67,2.27,-0.01],["H",4.54,0.9,1.3],["H",2.16,0.54,1.81],["H",1.13,-3.12,1.86],["H",1.73,-1.94,0.76],["H",-3.12,-2.57,2.54]],"bonds":[[0,1,2],[1,2,1],[2,3,2],[2,4,1],[4,5,1],[5,6,1],[6,7,1],[7,8,1],[8,9,1],[8,10,1],[10,11,1.5],[11,12,1.5],[12,13,1],[13,14,1.5],[14,15,1.5],[15,16,1.5],[16,17,1],[17,18,1],[18,19,1.5],[19,20,1.5],[20,21,1.5],[21,22,1.5],[22,23,1.5],[16,24,1.5],[24,25,1.5],[12,26,1.5],[26,27,1.5],[27,28,1],[27,29,1.5],[29,30,1.5],[30,31,1.5],[31,32,1.5],[9,4,1],[32,10,1.5],[25,13,1.5],[32,26,1.5],[23,18,1.5],[0,33,1],[0,34,1],[1,35,1],[5,36,1],[5,37,1],[6,38,1],[6,39,1],[7,40,1],[7,41,1],[8,42,1],[9,43,1],[9,44,1],[14,45,1],[15,46,1],[19,47,1],[20,48,1],[21,49,1],[22,50,1],[23,51,1],[24,52,1],[25,53,1],[28,54,1],[28,55,1],[30,56,1]]},"valsartan":{"name":"Valsartan","formula":"C24H29N5O3","atoms":[["C",-4.37,4.61,-1.16],["C",-3.74,3.23,-1.13],["C",-4.58,2.25,-0.32],["C",-3.97,0.84,-0.29],["C",-2.77,0.71,0.65],["O",-2.4,1.69,1.32],["N",-2.13,-0.52,0.72],["C",-1.05,-0.64,1.72],["C",0.34,-0.52,1.12],["C",0.67,0.48,0.2],["C",1.97,0.59,-0.31],["C",2.98,-0.28,0.11],["C",4.35,-0.16,-0.43],["C",4.8,-1.16,-1.32],["C",6.06,-1.09,-1.91],["C",6.9,-0.03,-1.62],["C",6.49,0.96,-0.73],["C",5.22,0.91,-0.12],["C",4.87,1.97,0.81],["N",5.18,3.28,0.57],["N",4.72,3.98,1.61],["N",4.19,3.07,2.41],["N",4.27,1.79,2.01],["C",2.67,-1.27,1.06],["C",1.36,-1.38,1.56],["C",-2.67,-1.77,0.09],["C",-1.59,-2.65,-0.61],["C",-1.04,-3.8,0.24],["C",-2.15,-3.24,-1.93],["C",-3.6,-2.57,1.02],["O",-4.18,-3.61,0.73],["O",-3.79,-2.01,2.24],["H",-3.76,5.3,-1.76],["H",-5.37,4.57,-1.62],["H",-4.47,5.02,-0.16],["H",-3.63,2.87,-2.16],["H",-2.73,3.32,-0.72],["H",-5.57,2.17,-0.78],["H",-4.73,2.62,0.7],["H",-3.67,0.56,-1.3],["H",-4.74,0.15,0.06],["H",-1.15,0.13,2.49],["H",-1.17,-1.59,2.24],["H",-0.08,1.19,-0.13],["H",2.18,1.38,-1.03],["H",4.14,-1.99,-1.58],["H",6.38,-1.86,-2.6],["H",7.88,0.03,-2.08],["H",7.16,1.78,-0.51],["H",3.74,3.32,3.3],["H",3.43,-1.95,1.42],["H",1.16,-2.14,2.31],["H",-3.34,-1.43,-0.71],["H",-0.75,-2.01,-0.9],["H",-0.72,-3.47,1.23],["H",-0.16,-4.25,-0.26],["H",-1.77,-4.6,0.38],["H",-1.38,-3.83,-2.44],["H",-2.46,-2.44,-2.6],["H",-3.0,-3.9,-1.74],["H",-4.42,-2.62,2.68]],"bonds":[[0,1,1],[1,2,1],[2,3,1],[3,4,1],[4,5,2],[4,6,1],[6,7,1],[7,8,1],[8,9,1.5],[9,10,1.5],[10,11,1.5],[11,12,1],[12,13,1.5],[13,14,1.5],[14,15,1.5],[15,16,1.5],[16,17,1.5],[17,18,1],[18,19,1.5],[19,20,1.5],[20,21,1.5],[21,22,1.5],[11,23,1.5],[23,24,1.5],[6,25,1],[25,26,1],[26,27,1],[26,28,1],[25,29,1],[29,30,2],[29,31,1],[24,8,1.5],[17,12,1.5],[22,18,1.5],[0,32,1],[0,33,1],[0,34,1],[1,35,1],[1,36,1],[2,37,1],[2,38,1],[3,39,1],[3,40,1],[7,41,1],[7,42,1],[9,43,1],[10,44,1],[13,45,1],[14,46,1],[15,47,1],[16,48,1],[21,49,1],[23,50,1],[24,51,1],[25,52,1],[26,53,1],[27,54,1],[27,55,1],[27,56,1],[28,57,1],[28,58,1],[28,59,1],[31,60,1]]},"losartan":{"name":"Losartan Potassium","formula":"C22H22ClKN6O","atoms":[["C",-4.5,3.67,-0.02],["C",-3.75,2.38,0.34],["C",-2.55,2.16,-0.58],["C",-1.75,0.91,-0.21],["C",-2.48,-0.37,-0.52],["N",-3.41,-0.52,-1.45],["C",-3.78,-1.84,-1.42],["Cl",-4.97,-2.46,-2.45],["C",-3.07,-2.52,-0.46],["C",-3.13,-3.94,-0.06],["O",-1.88,-4.53,-0.37],["N",-2.24,-1.58,0.11],["C",-1.32,-1.8,1.23],["C",0.13,-1.49,0.92],["C",0.73,-1.84,-0.29],["C",2.04,-1.47,-0.57],["C",2.8,-0.75,0.37],["C",4.17,-0.31,0.07],["C",5.18,-1.31,0.06],["C",6.51,-0.99,-0.21],["C",6.88,0.33,-0.46],["C",5.89,1.32,-0.45],["C",4.54,1.02,-0.2],["C",3.51,2.25,-0.24],["N",3.91,3.53,-0.45],["N",2.77,4.27,-0.38],["N",1.72,3.45,-0.15],["N",2.16,2.17,-0.07],["C",2.23,-0.48,1.62],["C",0.9,-0.84,1.89],["H",-5.35,3.81,0.65],["H",-3.84,4.53,0.08],["H",-4.87,3.63,-1.04],["H",-4.46,1.55,0.26],["H",-3.43,2.44,1.38],["H",-1.88,3.03,-0.49],["H",-2.88,2.13,-1.62],["H",-1.48,0.96,0.85],["H",-0.82,0.91,-0.8],["H",-3.32,-4.05,1.02],["H",-3.92,-4.5,-0.59],["H",-1.74,-4.39,-1.32],["H",-1.7,-1.16,2.04],["H",-1.4,-2.83,1.57],["H",0.16,-2.37,-1.06],["H",2.46,-1.69,-1.54],["H",4.92,-2.34,0.26],["H",7.27,-1.77,-0.21],["H",7.91,0.59,-0.66],["H",6.19,2.36,-0.65],["H",2.79,0.09,2.37],["H",0.48,-0.55,2.85],["K",-8.33,1.2,1.05]],"bonds":[[0,1,1],[1,2,1],[2,3,1],[3,4,1],[4,5,1.5],[5,6,1.5],[6,7,1],[6,8,1.5],[8,9,1],[9,10,1],[8,11,1.5],[11,12,1],[12,13,1],[13,14,1.5],[14,15,1.5],[15,16,1.5],[16,17,1],[17,18,1.5],[18,19,1.5],[19,20,1.5],[20,21,1.5],[21,22,1.5],[22,23,1],[23,24,1.5],[24,25,1.5],[25,26,1.5],[26,27,1.5],[16,28,1.5],[28,29,1.5],[11,4,1.5],[29,13,1.5],[22,17,1.5],[27,23,1.5],[0,30,1],[0,31,1],[0,32,1],[1,33,1],[1,34,1],[2,35,1],[2,36,1],[3,37,1],[3,38,1],[9,39,1],[9,40,1],[10,41,1],[12,42,1],[12,43,1],[14,44,1],[15,45,1],[18,46,1],[19,47,1],[20,48,1],[21,49,1],[28,50,1],[29,51,1]]},"atovaquone":{"name":"Atovaquone","formula":"C22H19ClO3","atoms":[["O",-1.29,2.34,0.34],["C",-2.16,1.27,0.21],["C",-1.7,0.02,-0.02],["C",-0.24,-0.36,-0.14],["C",0.65,0.05,1.06],["C",1.73,1.07,0.74],["C",2.58,0.73,-0.5],["C",1.85,-0.14,-1.53],["C",0.35,0.1,-1.49],["C",3.94,0.13,-0.12],["C",4.06,-1.1,0.52],["C",5.31,-1.62,0.86],["C",6.46,-0.89,0.56],["Cl",8.01,-1.52,0.97],["C",6.37,0.34,-0.08],["C",5.11,0.86,-0.42],["C",-2.69,-1.08,-0.17],["O",-2.34,-2.23,-0.41],["C",-4.14,-0.78,-0.03],["C",-5.08,-1.82,-0.16],["C",-6.44,-1.55,-0.04],["C",-6.87,-0.25,0.21],["C",-5.94,0.79,0.34],["C",-4.57,0.51,0.21],["C",-3.6,1.59,0.34],["O",-3.92,2.76,0.54],["H",-1.87,3.12,0.49],["H",-0.18,-1.46,-0.15],["H",1.13,-0.85,1.46],["H",0.03,0.42,1.9],["H",2.36,1.23,1.62],["H",1.24,2.03,0.55],["H",2.78,1.69,-1.0],["H",2.24,0.08,-2.53],["H",2.04,-1.21,-1.37],["H",-0.13,-0.46,-2.3],["H",0.14,1.16,-1.67],["H",3.18,-1.68,0.76],["H",5.38,-2.58,1.35],["H",7.27,0.9,-0.32],["H",5.06,1.82,-0.92],["H",-4.75,-2.84,-0.35],["H",-7.16,-2.35,-0.13],["H",-7.93,-0.04,0.31],["H",-6.28,1.8,0.53]],"bonds":[[0,1,1],[1,2,2],[2,3,1],[3,4,1],[4,5,1],[5,6,1],[6,7,1],[7,8,1],[6,9,1],[9,10,1.5],[10,11,1.5],[11,12,1.5],[12,13,1],[12,14,1.5],[14,15,1.5],[2,16,1],[16,17,2],[16,18,1],[18,19,1.5],[19,20,1.5],[20,21,1.5],[21,22,1.5],[22,23,1.5],[23,24,1],[24,25,2],[24,1,1],[8,3,1],[15,9,1.5],[23,18,1.5],[0,26,1],[3,27,1],[4,28,1],[4,29,1],[5,30,1],[5,31,1],[6,32,1],[7,33,1],[7,34,1],[8,35,1],[8,36,1],[10,37,1],[11,38,1],[14,39,1],[15,40,1],[19,41,1],[20,42,1],[21,43,1],[22,44,1]]}};
+/* Tiny ball-and-stick 3D molecule viewer: rotates while the cursor is over it (tap to spin on touch). */
+(function(){
+  var COL={C:'#5b6573',H:'#eef1f4',N:'#2f6fe4',O:'#e5432f',S:'#f2bf26',F:'#6fd04a',Cl:'#22b04c',K:'#9145d8'};
+  var RAD={H:.24,C:.36,N:.35,O:.35,S:.46,F:.32,Cl:.46,K:.72};
+  function shade(hex,f){var n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;
+    function c(x){return Math.max(0,Math.min(255,Math.round(f>0?x+(255-x)*f:x*(1+f))))}
+    return 'rgb('+c(r)+','+c(g)+','+c(b)+')';}
+  function Viewer(fig,mol){
+    var cv=fig.querySelector('canvas'),ctx=cv.getContext('2d');
+    var A=mol.atoms,B=mol.bonds,ay=-0.35,ax=0.25,vel=0,target=0,tilt=0.25,raf=0,W,H,S;
+    var R=0,Ry=0;A.forEach(function(a){R=Math.max(R,Math.hypot(a[1],a[3]));Ry=Math.max(Ry,Math.abs(a[2]))});Ry+=0.25*R;
+    function size(){var r=cv.getBoundingClientRect(),d=window.devicePixelRatio||1;
+      W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+      S=Math.min(W/(2*R+1.2),H/(2*Ry+1.2));draw();}
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      var cy=Math.cos(ay),sy=Math.sin(ay),cx=Math.cos(ax),sx=Math.sin(ax),P=[],items=[];
+      A.forEach(function(a,i){var x=a[1]*cy+a[3]*sy,z=-a[1]*sy+a[3]*cy,y=a[2]*cx-z*sx;z=a[2]*sx+z*cx;
+        var f=1+z*0.025;P[i]={x:W/2+x*S*f,y:H/2-y*S*f,z:z,f:f};items.push({t:0,i:i,z:z});});
+      B.forEach(function(b){items.push({t:1,b:b,z:(P[b[0]].z+P[b[1]].z)/2-0.3});});
+      items.sort(function(a,b){return a.z-b.z});
+      items.forEach(function(it){
+        if(it.t){var p=P[it.b[0]],q=P[it.b[1]],e1=A[it.b[0]][0],e2=A[it.b[1]][0],o=it.b[2];
+          var dx=q.x-p.x,dy=q.y-p.y,L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,w=0.15*S*(p.f+q.f)/2;
+          var offs=o===2?[-w*0.75,w*0.75]:[0];
+          offs.forEach(function(k){var w2=o===2?w*0.62:w;
+            var mx=(p.x+q.x)/2+nx*k,my=(p.y+q.y)/2+ny*k;
+            [[p.x+nx*k,p.y+ny*k,e1],[q.x+nx*k,q.y+ny*k,e2]].forEach(function(s){
+              ctx.lineCap='round';ctx.beginPath();ctx.moveTo(s[0],s[1]);ctx.lineTo(mx,my);
+              ctx.strokeStyle=shade(COL[s[2]]||'#999',-0.45);ctx.lineWidth=w2+1.4;ctx.stroke();
+              ctx.strokeStyle=shade(COL[s[2]]||'#999',0.05);ctx.lineWidth=w2;ctx.stroke();});});
+        }else{var a=A[it.i],p=P[it.i],c=COL[a[0]]||'#999',r=(RAD[a[0]]||.4)*S*p.f;
+          var g=ctx.createRadialGradient(p.x-r*.35,p.y-r*.4,r*.1,p.x,p.y,r);
+          g.addColorStop(0,shade(c,0.75));g.addColorStop(0.45,c);g.addColorStop(1,shade(c,-0.55));
+          ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fillStyle=g;ctx.fill();}
+      });
+    }
+    function loop(){vel+=(target-vel)*0.08;ay+=vel;ax+=(tilt-ax)*0.08;draw();
+      if(Math.abs(vel)>0.0004||target||Math.abs(tilt-ax)>0.001)raf=requestAnimationFrame(loop);else raf=0;}
+    function go(){if(!raf)raf=requestAnimationFrame(loop);}
+    cv.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){target=0.03;go();}});
+    cv.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){target=0;tilt=0.25;go();}});
+    cv.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var r=cv.getBoundingClientRect();
+      tilt=((e.clientY-r.top)/r.height-0.5)*1.2;target=0.012+0.05*Math.abs((e.clientX-r.left)/r.width-0.5);go();});
+    cv.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'){target=target?0:0.03;go();}});
+    window.addEventListener('resize',size);size();
+  }
+  document.querySelectorAll('figure.mol3d').forEach(function(fig){var m=MOLS[fig.dataset.mol];if(m)Viewer(fig,m);});
+})();
+</script>
 </body>
 </html>
