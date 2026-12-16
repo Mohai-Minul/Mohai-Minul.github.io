@@ -14,7 +14,7 @@
 .back{display:inline-flex;align-items:center;gap:7px;color:#7fd1c7;text-decoration:none;font-size:15px;font-weight:500;margin-bottom:18px}
 .back:hover{color:#fff}
 main.proj section{padding:64px 0}
-main.proj section:nth-of-type(even){background:#f2f4f1}
+main.proj section:nth-of-type(even){background-color:#f2f4f1}
 main.proj h2{font-size:clamp(24px,3vw,32px);color:var(--ink);margin-bottom:8px}
 main.proj .lede{color:var(--muted);max-width:760px;margin:0 0 28px}
 .route{list-style:none;counter-reset:st;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;max-width:860px}
