@@ -104,3 +104,6 @@
   figure.mol3d figcaption{max-width:360px;font-size:13px;color:var(--muted);text-align:center}
   figure.mol3d figcaption b{color:var(--ink);font-weight:600}
   @media (max-width:860px){nav{position:static}figure.mol3d{width:100%}figure.mol3d canvas{width:100%;max-width:340px}}
+.about-side{display:flex;flex-direction:column;gap:18px;align-self:start}
+.about-photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+.about-side .facts{align-self:stretch}
